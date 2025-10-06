@@ -23,12 +23,6 @@
 
 ---
 
-### 📊 GitHub Stats
-![Your Name's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=radical)  
-
----
-
 ### 🌱 Currently
 - Expanding expertise in **automation frameworks**  
 - Exploring **API contract testing & CI/CD pipelines**  
