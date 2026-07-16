@@ -11,12 +11,7 @@
 
 ## 🔍 About Me
 
-I'm a QA Engineer who enjoys breaking things on purpose - so users never have to. I test web and mobile
-applications end-to-end: functional, regression, exploratory, API, and performance testing, with over
-**350 test cases designed** and **200+ defects** tracked to resolution. Most recently, I designed and shipped
-**AquaBot**, an Arabic-English AI support chatbot built on Chatwoot and the Google Gemini API - from webhook
-integration to production debugging. I'm currently leveling up into test automation with Selenium, Playwright,
-and Cypress.
+**I'm a Software Quality Assurance Engineer who enjoys finding problems before users do**. I specialize in end-to-end testing for web and mobile applications, including functional, regression, exploratory, API, and performance testing. I've designed over **350 test cases**, tracked **200+ defects**, and collaborated closely with development teams to improve software quality. Most recently, I worked on **AquaBot**, an AI-powered Arabic/English support chatbot using **Chatwoot** and the **Google Gemini API**, contributing to integration, testing, and production debugging. I'm currently expanding my automation testing expertise with **Selenium**, **Playwright**, and **Cypress**.
 
 ---
 
